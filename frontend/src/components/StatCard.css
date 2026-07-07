@@ -1,0 +1,24 @@
+.stat-card {
+  padding: 20px 22px;
+}
+
+.stat-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.stat-value {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.stat-sublabel {
+  font-size: 0.8rem;
+  margin-top: 6px;
+  color: var(--text-muted);
+}

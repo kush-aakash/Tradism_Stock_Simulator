@@ -1,0 +1,117 @@
+.trade-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.trade-chart-panel .panel-header {
+  align-items: flex-start;
+}
+
+.trade-symbol-select {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.trade-symbol-select select {
+  width: auto;
+  min-width: 220px;
+  font-family: var(--font-body);
+}
+
+.trade-current-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.trade-current-price .up,
+.trade-current-price .down {
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.trade-holding-note {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-soft);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.trade-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.side-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 4px;
+}
+
+.side-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-weight: 700;
+  padding: 10px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.88rem;
+}
+
+.side-btn.active-buy {
+  background: var(--gain-dim);
+  color: var(--gain);
+}
+
+.side-btn.active-sell {
+  background: var(--loss-dim);
+  color: var(--loss);
+}
+
+.trade-summary {
+  background: var(--bg);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.trade-summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.87rem;
+}
+
+.trade-summary-row.muted {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  border-top: 1px dashed var(--border-soft);
+  padding-top: 8px;
+  margin-top: 2px;
+}
+
+.trade-submit {
+  padding: 13px 0;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+  .trade-layout {
+    grid-template-columns: 1fr;
+  }
+}
